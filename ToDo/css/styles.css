@@ -17,8 +17,7 @@ body {
 }
 
 /* Contentores Principais */
-div,
-body>form {
+div, body > form {
     width: 100%;
     max-width: 500px;
 }
@@ -34,7 +33,7 @@ fieldset {
 /* =========================================
    CABEÇALHO DA LISTA DE TAREFAS (index.php)
    ========================================= */
-body>h2 {
+body > h2 {
     width: 100%;
     max-width: 500px;
     font-size: 1.4rem;
@@ -42,7 +41,7 @@ body>h2 {
     margin-bottom: 12px;
 }
 
-body>a[href="logout.php"] {
+body > a[href="logout.php"] {
     width: 100%;
     max-width: 500px;
     display: flex;
@@ -52,7 +51,7 @@ body>a[href="logout.php"] {
     margin-bottom: 25px;
 }
 
-body>a[href="logout.php"] button {
+body > a[href="logout.php"] button {
     background-color: transparent;
     color: #e71d36;
     border: 1px solid #e71d36;
@@ -64,7 +63,7 @@ body>a[href="logout.php"] button {
     transition: all 0.2s;
 }
 
-body>a[href="logout.php"] button:hover {
+body > a[href="logout.php"] button:hover {
     background-color: #e71d36;
     color: #fff;
 }
@@ -171,7 +170,9 @@ li {
     border-radius: 8px;
     display: flex;
     align-items: center;
-    justify-content: space-between;
+    justify-content: flex-start;
+    text-align: left;
+    gap: 10px;
     box-shadow: 0 2px 4px rgba(0, 0, 0, 0.04);
     transition: transform 0.1s ease;
 }
@@ -188,6 +189,7 @@ li:hover {
 
 li a {
     text-decoration: none;
+    flex-shrink: 0;
 }
 
 li button {
@@ -202,16 +204,18 @@ li button {
 
 li a:first-child button {
     color: #2ec4b6;
-    margin-right: 10px;
 }
 
 li a:first-child button:hover {
     background-color: #e6f9f7;
 }
 
+li a:last-child {
+    margin-left: auto;
+}
+
 li a:last-child button {
     color: #e71d36;
-    margin-left: auto;
 }
 
 li a:last-child button:hover {
@@ -276,19 +280,19 @@ form[action="processardados.php"] p {
 }
 
 /* Link "Não tem conta? Cadastrar" abaixo do Login */
-div>p {
+div > p {
     text-align: center;
     margin-top: 16px;
     font-size: 0.95rem;
     color: #555;
 }
 
-div>p a {
+div > p a {
     color: #4a90e2;
     font-weight: 600;
     text-decoration: none;
 }
 
-div>p a:hover {
+div > p a:hover {
     text-decoration: underline;
 }
